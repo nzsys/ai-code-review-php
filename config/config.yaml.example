@@ -1,0 +1,44 @@
+claude:
+  api_key: YOUR_CLAUDE_API_KEY_HERE
+  model: claude-sonnet-4-5-20250929
+  max_tokens: 4096
+  temperature: 0.3
+
+review:
+  guidelines_dir: guidelines
+  output_format: markdown
+  severity_levels:
+    - critical
+    - warning
+    - info
+    - suggestion
+
+languages:
+  php:
+    extensions: [php]
+    guidelines:
+      - architecture
+      - code-quality
+      - database
+      - security
+      - error-handling
+      - testing
+      - php
+
+  javascript:
+    extensions: [js, jsx]
+    guidelines:
+      - architecture
+      - code-quality
+      - security
+      - error-handling
+      - testing
+
+  typescript:
+    extensions: [ts, tsx]
+    guidelines:
+      - architecture
+      - code-quality
+      - security
+      - error-handling
+      - testing

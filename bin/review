@@ -1,0 +1,17 @@
+#!/usr/bin/env php
+<?php
+
+require __DIR__ . '/../vendor/autoload.php';
+
+use CodeReview\Command\ReviewFileCommand;
+use CodeReview\Command\ReviewDiffCommand;
+use CodeReview\Command\InitGuidelinesCommand;
+use Symfony\Component\Console\Application;
+
+$application = new Application('AI Code Review', '1.0.0');
+
+$application->add(new ReviewFileCommand());
+$application->add(new ReviewDiffCommand());
+$application->add(new InitGuidelinesCommand());
+
+$application->run();
